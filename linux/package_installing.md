@@ -620,12 +620,8 @@ sudo apt remove nginx
 
 **Level:** Beginner
 
-**Topic:** Advanced Package Tool (APT)
-
 **Environment:** Ubuntu / Debian
 
 **Documentation Type:** Technical Learning Notes
 
-**Status:** Beginner
-
-**Topic:** Debian Package Management with dpkg
+**Topic:** Debian Package Management with dpkg and apt
